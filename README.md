@@ -1,0 +1,2 @@
+# MinKhalt
+MinKhalt12
